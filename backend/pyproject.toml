@@ -1,0 +1,31 @@
+[project]
+name = "skillsphere-backend"
+version = "0.1.0"
+description = "Backend API for the SkillSphere AI-native innovation ecosystem."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "sqlalchemy",
+    "alembic",
+    "psycopg[binary]",
+    "pydantic-settings",
+    "python-dotenv",
+    "python-jose[cryptography]",
+    "passlib[bcrypt]",
+    "structlog",
+    "pwdlib>=0.3.0",
+    "argon2-cffi>=25.1.0",
+    "pyjwt>=2.13.0",
+    "email-validator>=2.3.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "httpx",
+    "ruff",
+    "mypy",
+]
